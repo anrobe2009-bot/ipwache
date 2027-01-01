@@ -1,0 +1,18 @@
+#!/usr/bin/python3 -I
+import sys
+
+sys.path.insert(0, "/usr/local/lib/ipwache")
+sys.dont_write_bytecode = True
+
+import json
+from ipwache.helfer import Helfer
+
+if sys.argv[1:] == ["protokoll"]:
+    from ipwache.protokoll import folgen
+    folgen()
+    sys.exit(0)
+
+if len(sys.argv) != 1:
+    sys.exit(2)
+
+print(json.dumps(Helfer().status()))

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <action id="de.ipwache.helfer.aendern">
+    <description>IP-Wache ändern</description>
+    <message>Anmeldung, um die IP-Wache zu ändern</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>yes</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/local/libexec/ipwache-helfer</annotate>
+  </action>
+  <action id="de.ipwache.helfer.status">
+    <description>Zustand der IP-Wache lesen</description>
+    <message>Anmeldung, um den Zustand der IP-Wache zu lesen</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>yes</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/local/libexec/ipwache-status</annotate>
+  </action>
+</policyconfig>

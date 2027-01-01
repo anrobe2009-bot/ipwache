@@ -1,0 +1,14 @@
+#!/usr/bin/python3 -I
+import os
+import sys
+
+sys.path.insert(0, "/usr/local/lib/ipwache")
+sys.dont_write_bytecode = True
+
+from ipwache.helfer import haupt  # noqa: E402
+
+# Nur der Systemdienst stellt den Zustand beim Hochfahren wieder her.
+if "PKEXEC_UID" in os.environ and sys.argv[1:2] in (["boot"], ["status"]):
+    sys.exit(2)
+
+sys.exit(haupt())

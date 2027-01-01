@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=IP-Wache
+Exec=/usr/bin/python3 -m ipwache
+Path=/usr/local/lib/ipwache
+Icon=ipwache
+Terminal=false
+Categories=Network;Security;
